@@ -129,13 +129,4 @@ compare outputs.
 - Sending decompiled code to a hosted AI shares that code with the provider.
   Use local models (Ollama) for sensitive material.
 
-## Troubleshooting
 
-| Symptom | Likely cause |
-|---|---|
-| `Cannot reach eval server on port 31337` | Plugin not started for the open binary; use *Start Server* |
-| `ModuleNotFoundError: mcp` | `pip install "mcp[cli]"` for the Python your AI app launches |
-| AI app shows no tools | Wrong path in the config (must be absolute); restart the app |
-| A check returns an `error` entry | API difference in your Binary Ninja version; paste it to your AI for a fix |
-| Checks very slow | Large binary; the server handles one request at a time |
-| `ModuleNotFoundError: binaryninja` (headless scripts) | Run `scripts/install_api.py` from your Binary Ninja install folder |
