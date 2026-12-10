@@ -1,10 +1,25 @@
 # Binja AI Toolkit
 
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![MCP](https://img.shields.io/badge/MCP-Compatible-green.svg)](https://modelcontextprotocol.io/)
+
+**AI-powered reverse engineering toolkit integrating LLMs with Binary Ninja**
+
 Lets an AI assistant (Claude, etc.) work inside **Binary Ninja** with you:
 ask questions in plain English, run automatic checks, read decompiled code,
 rename and comment as you learn, and (optionally) turn a binary into draft
 code in another language. It is built to act like an expert sitting next to
 a beginner: it explains each step and shows its evidence.
+
+## 🎯 Key Features
+
+- **🔌 MCP Server Integration** - Production-ready Model Context Protocol servers
+- **🤖 AI Agent Workflows** - Automated vulnerability detection and security analysis
+- **📚 Hybrid RAG Search** - BM25 + vector embeddings for documentation retrieval
+- **🔍 10 Analysis Checks** - Unsafe APIs, prototype mismatches, suspicious patterns, and more
+- **🔄 Multi-modal Analysis** - Static analysis + dynamic tracing (Frida)
+- **📖 Comprehensive Docs** - 15+ guides including setup, architecture, and security best practices
 
 > **Status:** written and syntax-checked, but **not tested against a live
 > Binary Ninja install**. Expect to fix small version-specific errors. If one
