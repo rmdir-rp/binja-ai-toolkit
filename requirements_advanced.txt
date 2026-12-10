@@ -1,0 +1,33 @@
+# Advanced AI Security Toolkit Requirements
+
+# Core (already have these)
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+
+# LlamaIndex - Enhanced RAG
+llama-index>=0.9.0
+llama-index-llms-ollama>=0.1.0
+llama-index-embeddings-ollama>=0.1.0
+
+# LangChain/LangGraph - Already have
+langgraph>=0.0.20
+langchain>=0.1.0
+langchain-community>=0.0.10
+
+# AutoGen - Multi-agent
+pyautogen>=0.2.0
+
+# DSPy - Auto-optimize prompts
+dspy-ai>=2.4.0
+
+# GNN - Graph Neural Networks
+torch>=2.0.0
+torch-geometric>=2.3.0
+networkx>=3.0
+
+# MCP - Claude Code integration
+mcp[cli]>=0.1.0
+
+# Utility
+numpy>=1.24.0
+pandas>=2.0.0

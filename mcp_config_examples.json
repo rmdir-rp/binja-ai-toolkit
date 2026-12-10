@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "binja-eval": {
+      "command": "python3",
+      "args": ["/FULL/PATH/TO/binja-ai-toolkit/core/binja_eval_mcp.py"]
+    },
+    "rag-notes": {
+      "command": "python3",
+      "args": ["/FULL/PATH/TO/binja-ai-toolkit/extras/rag_notes_mcp.py"],
+      "env": { "RAG_EMBED_MODEL": "nomic-embed-text" }
+    }
+  }
+}

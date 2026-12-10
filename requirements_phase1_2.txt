@@ -1,0 +1,20 @@
+# Phase 1: RAG + Document Search
+chromadb>=0.4.22
+llama-index>=0.10.0
+llama-index-llms-ollama>=0.1.0
+llama-index-embeddings-ollama>=0.1.0
+sentence-transformers>=2.3.1
+numpy>=1.24.0
+
+# Phase 2: ML Triage
+lightgbm>=4.1.0
+scikit-learn>=1.3.0
+pandas>=2.1.0
+shap>=0.44.0
+
+# DSPy
+dspy-ai>=2.4.0
+
+# Additional utilities
+tqdm>=4.66.0
+joblib>=1.3.0
